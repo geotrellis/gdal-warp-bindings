@@ -19,6 +19,7 @@ These bindings require a GDAL installation on your machine with the appropriate 
 
 | GDAL Warp Bindings | OS                     |  GDAL  | Shared Library {so,dylib,dll} |
 |--------------------|------------------------|--------|-------------------------------|
+|             3.13.2 | Linux, MacOS, Windows† | 3.13.x | libgdal.so.39.3.13.1          |
 |             3.13.1 | Linux, MacOS, Windows† | 3.13.x | libgdal.so.39.3.13.1          |
 |             3.13.0 | Linux, MacOS, Windows† | 3.13.x | libgdal.so.39.3.13.1          |
 |             3.12.0 | Linux, MacOS, Windows  | 3.12.x | libgdal.so.38.3.12.4          |

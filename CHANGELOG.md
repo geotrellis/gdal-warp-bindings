@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v3.13.2] - 2026-12-04
 ### Added
 - GDAL BandType constants update [#142](https://github.com/geotrellis/gdal-warp-bindings/pull/142)
 
@@ -92,7 +93,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The first library release
 
-[Unreleased]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.13.1...HEAD
+[Unreleased]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.13.2...HEAD
+[v3.13.2]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.13.1...v3.13.2
 [v3.13.1]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.13.0...v3.13.1
 [v3.13.0]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.12.0...v3.13.0
 [v3.12.0]: https://github.com/geotrellis/gdal-warp-bindings/compare/v3.11.0...v3.12.0
