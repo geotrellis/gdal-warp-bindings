@@ -517,6 +517,8 @@ JNIEXPORT jint JNICALL Java_com_azavea_gdal_GDALWarp_get_1data(JNIEnv *env, jobj
     case com_azavea_gdal_GDALWarp_GDT_Int16:
     case com_azavea_gdal_GDALWarp_GDT_UInt16:
     case com_azavea_gdal_GDALWarp_GDT_CInt16:
+    case com_azavea_gdal_GDALWarp_GDT_Float16:
+    case com_azavea_gdal_GDALWarp_GDT_CFloat16:
         for (int i = 0; i <= length - sizeof(uint16_t); i += sizeof(uint16_t))
         {
             uint16_t *ptr = (uint16_t *)(data + i);
@@ -536,6 +538,8 @@ JNIEXPORT jint JNICALL Java_com_azavea_gdal_GDALWarp_get_1data(JNIEnv *env, jobj
         break;
     case com_azavea_gdal_GDALWarp_GDT_Float64:
     case com_azavea_gdal_GDALWarp_GDT_CFloat64:
+    case com_azavea_gdal_GDALWarp_GDT_UInt64:
+    case com_azavea_gdal_GDALWarp_GDT_Int64:
         for (int i = 0; i <= length - sizeof(uint64_t); i += sizeof(uint64_t))
         {
             uint64_t *ptr = (uint64_t *)(data + i);

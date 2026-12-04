@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- GDAL BandType constants update [#142](https://github.com/geotrellis/gdal-warp-bindings/pull/142)
+
 ### Changed
 - GDALWarp syntax cleanup [#141](https://github.com/geotrellis/gdal-warp-bindings/issues/141)
 
